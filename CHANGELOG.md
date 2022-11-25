@@ -1,1 +1,2 @@
 - 2022-11-24: Refactor utility functions
+- 2022-11-25: Update .gitignore
